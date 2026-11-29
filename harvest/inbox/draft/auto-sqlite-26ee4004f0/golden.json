@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/update.c",
+        "anchor": "sqlite3VdbeAddOp3(v, OP_Column, iEph, iRowidExpr, regNewRowid);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 2a63967ce5f4e81e62e901f1494a2766edd51cd0 Fix UPDATE FROM so that it reads the correct column for the rowid when :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

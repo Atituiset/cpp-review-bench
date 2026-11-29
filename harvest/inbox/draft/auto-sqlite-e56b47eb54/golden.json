@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/fts5Int.h",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT eb5e32b2a02b11be31aa2bd402ea500a65965ef8 Ensure that the fts5 configuration cookie is updated whenever a 'rebuild' or 'delete-all' command is run. Report [bugs:/ :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

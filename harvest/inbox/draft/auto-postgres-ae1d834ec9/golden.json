@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/rangetypes_gist.c",
+        "anchor": "result = range_gist_consistent_leaf_multirange(typcache, strategy, key,",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 9b0d1a3539796582fd97b0855bb9afce5b0ad97d Fix GiST contained-by scans of multiranges :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

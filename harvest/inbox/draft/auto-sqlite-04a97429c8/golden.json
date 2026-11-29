@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3.c",
+        "anchor": "while( rc==SQLITE_OK && pExpr->iDocid!=iDocid ){",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 0d7d5743dfba0913c9557d70e420766ae2272896 Fix an fts3 problem involving a NOT query, the offsets() function, and a row with docid=0. Report [bugs:/info/2026-11-27 :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
