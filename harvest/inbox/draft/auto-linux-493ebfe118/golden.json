@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/cifs_unicode.c",
+        "anchor": "len = utf16s_to_utf8s(from, 3, UTF16_LITTLE_ENDIAN, target, 6);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 088c27249716d8484acbd2fb2bc89f301e11cba4 Merge tag 'cifs-fixes-7.4-rc5' of https://git.manguebit.org/linux :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

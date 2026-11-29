@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/loadext.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 77fe55c3de5c3a8585a2b1613ef9cdf7017b7ec5 The sqlite3_incomplete symbol is not available with SQLITE_OMIT_COMPLETE. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

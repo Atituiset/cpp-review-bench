@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/qrf.c",
+        "anchor": "sqlite3_str_appendf(qrf.pOut,\"/* %lld row%s inserted */\\n\",",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT df27f5aaf31caa39a5f90ea7836fa2a63c75d390 QRF cosmetic tweak: relocate a C-style comment. Addresses [bugs:dcea3be3b4|(non-)bug report 2026-11-28T10:36:34Z]. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

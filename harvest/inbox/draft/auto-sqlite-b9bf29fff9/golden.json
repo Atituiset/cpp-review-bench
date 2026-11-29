@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_index.c",
+        "anchor": "pSeg->iLeafPgno==pSeg->iTermLeafPgno",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT a31b4a7cd91139f71281b28f1da08e42d815137f Fix a problem in fts5 secure-delete mode triggered by deleting all entries for a term with a doclist-index when that ter :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

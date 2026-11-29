@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/fts5_config.c",
+        "anchor": "pConfig->bPrefixInsttoken = (bVal ? 1 : 0);",
+        "line": 9,
+        "function": null,
+        "rationale": "COMMIT 3546c3916c04352ee44d1288bdc1cc7c6940e19f Ensure that persistent fts5 options 'rank', 'secure-delete' and 'insttoken' are all correctly reverted by ROLLBACK and R :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
