@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/subscriptioncmds.c",
+        "anchor": "subid = GetNewOidWithIndex(rel, SubscriptionObjectIndexId,",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT ea39d58e4b8242ec5da211364b20ffd3d4000a51 Preserve subscription OIDs across pg_upgrade. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

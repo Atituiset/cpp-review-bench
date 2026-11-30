@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/varlena.c",
+        "anchor": "unicode_norm_form_from_string(const char *formstr)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 04475b6cf82c3a2ec2f16f964d1b21edf3657cb2 Add ASCII fast path to Unicode normalization functions :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

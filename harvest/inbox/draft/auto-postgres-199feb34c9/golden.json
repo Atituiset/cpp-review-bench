@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/brin_xlog.c",
+        "anchor": "regpgno = BufferGetBlockNumber(buffer);",
+        "line": 2,
+        "function": null,
+        "rationale": "COMMIT 9526a195492ce907c8813b85ddc9c0588bd27d6c Fix BRIN redo when inserting into a missing page :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

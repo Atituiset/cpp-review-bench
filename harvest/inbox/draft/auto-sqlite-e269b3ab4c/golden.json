@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/sqlite3session.c",
+        "anchor": "\" AND (?%d OR ?%d IS %w.%w)\", i+1+nCol, i+1, zTab, azCol[i]",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 1c8b40a40349fba87d5169a5c6f79e3e90f7ae60 Fix a case in the sessions module where table names were not being quoted correctly. Report [bugs:/info/2026-11-30T03:13 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
