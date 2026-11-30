@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3_write.c",
+        "anchor": "for(/* no-op */; zText[i]>='0' && zText[i]<='9'; i++){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT ae86a977684b748cbb95b763a4d6f097617569ac Consider any fts3 record that represents that more than 2^48 bytes of data have been written to a segment to be corrupt. :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

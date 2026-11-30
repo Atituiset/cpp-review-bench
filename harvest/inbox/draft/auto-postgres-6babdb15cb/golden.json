@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/parsexlog.c",
+        "anchor": "snprintf(xlogfname, MAXFNAMELEN, XLOGDIR \"/\");",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT e6671a7489e933d5e8a5e0380a9e4fb0602d9141 pg_rewind: Fix buffer size passed when building WAL file name :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

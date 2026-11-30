@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/mcv.c",
+        "anchor": "Assert(var->vartype == BOOLOID);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 88771ce3c6a7af5d93c2d7865e4738c24689be4a Fix MCV extended statistics with boolean clauses on domains over bool :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

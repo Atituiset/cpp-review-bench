@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/btreeinfo.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 21e3a169108e17ae2a6cdac925f80e366e5cc471 In the (unused and untested) btreeinfo.c extension, mark the extension :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
