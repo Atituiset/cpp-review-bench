@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/nodeWindowAgg.c",
+        "anchor": "if (winobj->seekpos < pos - 1)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT b7822f9992216f9aa85422337c15f1e7a8d6db72 Make tuplestores support absolute row numbers, fixing a WindowAgg bug. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
