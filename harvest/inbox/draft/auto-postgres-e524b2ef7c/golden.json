@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/walsender.c",
+        "anchor": "WalSndWait(wakeEvents, sleeptime, wait_event, loc);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 93f5e9d405f84079f429c61d1e0f2d7dc5476765 Fix lost wakeups for standby confirmation in logical WAL senders :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

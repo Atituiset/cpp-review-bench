@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_index.c",
+        "anchor": "if( fts5IndexColsetTest(pCtx->pColset, iVal) ){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 2e39bda0a9131a0b9972af0b5df23e2a62a64707 Fix another minor buffer overrun in fts5. This time dealing with corrupt detail=column records. Issue 4 of report [bugs: :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

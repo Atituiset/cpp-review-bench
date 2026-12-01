@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pg_dump.c",
+        "anchor": "bool\t\tnull_seqtuple;\t/* did pg_get_sequence_data return nulls? */",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 458c77d74d2bab2014e97f01df19dc805dc7b42a pg_dump: Only gather data for sequences to be dumped. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/wal.c",
+        "anchor": "rc = walWriteToLog(p, aFrame, sizeof(aFrame), iOffset);",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT b7120573730f77217f77acebf220f22a21736474 When writing to WAL, write page data before the frame header in most cases. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

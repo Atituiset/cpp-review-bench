@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3.c",
+        "anchor": "i64 nAlloc = (i64)nPoslist*2 + FTS3_BUFFER_PADDING;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 1b33c3b539713eeaddb5709e3ca1543c6ba89548 Fix a small buffer overrun in fts3 when handling corrupt records. Issue 5 of report [bugs:/info/2026-12-01T10:50:37Z | 2 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

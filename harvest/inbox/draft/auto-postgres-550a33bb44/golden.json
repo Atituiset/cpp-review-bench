@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/tuplestore.c",
+        "anchor": "if (tuple == NULL)",
+        "line": 8,
+        "function": null,
+        "rationale": "COMMIT b7822f9992216f9aa85422337c15f1e7a8d6db72 Make tuplestores support absolute row numbers, fixing a WindowAgg bug. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
