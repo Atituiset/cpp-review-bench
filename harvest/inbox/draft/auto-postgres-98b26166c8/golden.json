@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/indxpath.c",
+        "anchor": "if (bms_membership(rinfo->clause_relids) == BMS_SINGLETON)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 9774003d95385e129e5f2b31c28d7bfe96a76b16 Simplify the uniqueness proof for self-join elimination :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

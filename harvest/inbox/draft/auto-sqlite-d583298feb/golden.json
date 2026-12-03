@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/os.c",
+        "anchor": "return pVfs->xDelete!=0 ? pVfs->xDelete(pVfs, zPath, dirSync) : SQLITE_OK;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT e44b26c87933e6c0f2f7645c9d2f80c15e851613 Document that the VFS xDelete() method must return either SQLITE_OK, or else SQLITE_IOERR or one of its extended counter :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

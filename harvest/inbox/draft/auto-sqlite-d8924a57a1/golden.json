@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/backup.c",
+        "anchor": "return (rc!=SQLITE_OK && rc!=SQLITE_BUSY && ALWAYS(rc!=SQLITE_LOCKED));",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 6d1d31249fcbb4f803a9d4a0156737e8546f0ce9 Have the backup code consider the extended versions of SQLITE_BUSY and SQLITE_LOCKED (e.g. SQLITE_LOCKED_SHAREDCACHE) to :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

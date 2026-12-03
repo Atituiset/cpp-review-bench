@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/parse_expr.c",
+        "anchor": "List\t   *fields;",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT f68727292ae2e5dcce7d439a897b5dd96c4414c0 Fix nullingrels of whole-row references to JOIN USING aliases :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
