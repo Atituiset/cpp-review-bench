@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/logicalctl.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT c9f03305f3be7b9fad22332d985b6f99585691fe Fix postmaster PANIC when checking whether logical decoding is enabled. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

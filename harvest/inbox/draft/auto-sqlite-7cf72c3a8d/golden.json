@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vdbevtab.c",
+        "anchor": "case 5:   /* p4 */",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 691c35d794903a60e77974f4dfbc658cf2350452 Fix a harmless compiler warning. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

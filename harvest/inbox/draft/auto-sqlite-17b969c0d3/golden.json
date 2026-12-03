@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vec1.c",
+        "anchor": "iBucket = vec1BestMatchSimple(",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 54c7302bcfed29a271b92b26f26b018cf1b2debf Fix the undocumented \"distance\" stats in vec1 so that they work for databases that use cosine distance as well. Report [ :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

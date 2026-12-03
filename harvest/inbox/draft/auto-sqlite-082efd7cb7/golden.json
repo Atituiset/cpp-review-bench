@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbeapi.c",
+        "anchor": "v->rc = rc = SQLITE_NOMEM_BKPT;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 09d7113481079077a2f2e6cc3959f0ebbb908848 Be sure to call sqlite3ApiExit() following an OOM in sqlite3Reprepare(). :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

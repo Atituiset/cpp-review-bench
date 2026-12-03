@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/attach.c",
+        "anchor": "sqlite3BtreeEnter(pNew->pBt);",
+        "line": 11,
+        "function": null,
+        "rationale": "COMMIT 1322a54ddf2c343befc9ec11995465bea44ee561 Avoid a potential race condition between ATTACH and other database users in shared-cache mode. Report [bugs:/info/2026-1 :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

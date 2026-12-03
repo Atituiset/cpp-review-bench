@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/tidpath.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 76a61ad420534dbf09aa19d0807b09bf6434925e Put the scanned relation's CTID first in parameterized TID quals :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
