@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/basebackup_incremental.c",
+        "anchor": "LSN_FORMAT_ARGS(tli_end_lsn))));",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT dc60252d0bec295458b73d3a023d2a4bb4cd5348 Add hints for missing WAL summaries during incremental backup :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
