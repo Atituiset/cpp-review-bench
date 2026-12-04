@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/btree_time.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT c061fd5547e0b0fd35f02787245592dcc4a3a269 Fix btree_gist's timetz opclass for inequality searches. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

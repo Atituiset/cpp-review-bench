@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pgp-armor.c",
+        "anchor": "if (!end)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 7f81519ec3fc88ee650ddeb6344cba10327ad71b Reject invalid base64 encoded values with data after padding :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

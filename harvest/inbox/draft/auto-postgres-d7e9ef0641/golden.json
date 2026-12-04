@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/prepjointree.c",
+        "anchor": "else if (jointype == JOIN_RIGHT)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT dd4b3eb20346bcffb7d44a3a935b6e6e252663b6 Fix virtual generated column evaluation in MERGE RETURNING. :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/select.c",
+        "anchor": "|| (ALWAYS(p->pLimit!=0) && p->pLimit->pRight==0)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 4a3d077649979108487ad36a414f549ab06370ca Do not ignore the DISTINCT on a trigger-step SELECT that has a LIMIT, since :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

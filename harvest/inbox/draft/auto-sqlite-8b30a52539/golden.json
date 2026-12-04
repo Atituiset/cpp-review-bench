@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/sqlite3session.h",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT ad0675841e137c20bacbb3bc71b426f0cf9233e1 When generating changesets and patchsets, have the session module consider primary key values to refer to the same row o :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
