@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/expr.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 107cbc8b41f546c696e2a30b86faa051f6eda3ef The USING column of a FULL JOIN has the affinity of the left table, but its :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

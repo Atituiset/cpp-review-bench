@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/fts3.c",
+        "anchor": "if( rc!=SQLITE_OK ) return rc;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT d60b63001e728dc68e255384c82e0e90c6ae0718 Avoid a memory leak that could follow an OOM error in fts3. Report [bugs:/info/2026-12-04T11:38:14Z | 2026-12-04T11:38:1 :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

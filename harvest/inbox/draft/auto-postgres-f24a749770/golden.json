@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/sort_template.h",
+        "anchor": "typedef int (*ST_COMPARATOR_TYPE_NAME) (const ST_ELEMENT_TYPE *,",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 7d3351719bd21401d9bc5a7d521e2ca78c039bb1 Fix macro substitution in sort_template.h :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

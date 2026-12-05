@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/qrf.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT feab0b77a4d3f9167f1307cdf3d0cc3487fdb3f8 Fix a QRF extension CSV export regression, introduced in [dbc1d6f0a3], which left blobs unquoted. [bugs:ad27b7b00b|Bug r :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
