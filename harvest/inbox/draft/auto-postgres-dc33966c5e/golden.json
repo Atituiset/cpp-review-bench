@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/tuplesort.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 64ec87dec52474015645f693e7461d49c0b88e38 Fix memory leak in bounded sorts :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

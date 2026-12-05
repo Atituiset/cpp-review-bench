@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/eval.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 04f07f095c21a92bda6308bc5fc9970150f67c13 Fix a memory leak in the eval extension triggered by an eval script both returning rows and failing. [bugs:5bfd1ae6fd|Bu :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

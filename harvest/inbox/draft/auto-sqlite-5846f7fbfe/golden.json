@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/expr.c",
+        "anchor": "m |= exprScanOperand(pWalker, pExpr->x.pList->a[i].pExpr);",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT b73de4d96bdeb28c4f91b685e17422efa893ddcf A GROUP BY or PARTITION BY term in the list on the right of IN is compared as :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/be-secure-openssl.c",
+        "anchor": "static bool initialize_ecdh(SSL_CTX *context, bool isServerStart);",
+        "line": 8,
+        "function": null,
+        "rationale": "COMMIT 9cd6fe0d0ab671626734cfd469c78578e3dfdf00 Improve the description of the ssl_groups GUC :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

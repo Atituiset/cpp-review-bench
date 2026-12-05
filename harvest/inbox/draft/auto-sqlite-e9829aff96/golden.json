@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/date.c",
+        "anchor": "if( !bAllowTZ && zDate[0] ) return 1;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 082dea3ae369d9e2d5b5e044cc0d5ce3b5985393 Fix regression in [1cbe4599b0304177]: Allow whitespace after a timeshift :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
