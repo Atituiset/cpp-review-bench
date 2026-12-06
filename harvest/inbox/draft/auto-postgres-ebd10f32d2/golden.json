@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/tsvector_op.c",
+        "anchor": "data->pos[data->npos++] = output_pos;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 8d90516d76dc0e0ab570096936f0b7083cf76346 Fix wraparound of lexeme positions in tsquery execution. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

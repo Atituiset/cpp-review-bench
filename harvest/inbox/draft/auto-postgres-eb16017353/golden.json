@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/btree_interval.c",
+        "anchor": "return INTERVAL_TO_SEC(i);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 2e66cb5bdfe61c3950a9b526c4157539c5356531 Further improve btree_gist's handling of infinite and large intervals. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
