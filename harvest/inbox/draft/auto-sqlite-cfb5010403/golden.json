@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/fts5_hash.c",
+        "anchor": "if( (p->nAlloc - p->nData) < (9 + 4 + 1 + 3 + 5) ){",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 18fddd4ce309d04f749e8578740808088fe683a4 Need one extra byte allocated for a poslist in the worst-case scenario. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/sqlite3session.c",
+        "anchor": "sessionBufferGrow(&p->tblhdr, nByte, &rc);",
+        "line": 9,
+        "function": null,
+        "rationale": "COMMIT 5e030c441d3597354f053180532a46970a401b77 Fix a buffer overread that could follow an OOM in the session module. Report [bugs:/info/2026-12-05T12:54:05Z | 2026-12- :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

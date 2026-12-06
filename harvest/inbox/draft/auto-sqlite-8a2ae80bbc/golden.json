@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vec1.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT b891cbb0cc9f5f955aaeeb9c44b96b2fab27ff54 In vec1, improve checks that prevent corrupt models from being loaded. Report [bugs:/info/2026-12-05T12:48:15Z | 2026-12 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

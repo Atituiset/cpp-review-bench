@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/test_session.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT ad17e1e360bcbd354f1eb9cff87d63038a5d224d Ensure sqlite3changeset_concat() zeroes its output parameters if an error occurs. Report [bugs:/info/2026-12-05T10:51:45 :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
