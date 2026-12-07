@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/select.c",
+        "anchor": "static int selectExpanderWalk(Walker*, Select*);",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT f83cc787f970073a9365126e68e329aace775259 Minor tweaks so that builds finish with -DSQLITE_OMIT_CTES or :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

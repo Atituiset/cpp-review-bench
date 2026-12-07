@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pg_list.h",
+        "anchor": "return (ListCell *) c;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 120b0097ad164f6cd019be673806b4ef98957643 Fix -Wcast-qual warning in lnext() :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

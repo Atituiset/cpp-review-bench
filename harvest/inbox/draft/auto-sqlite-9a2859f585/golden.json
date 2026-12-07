@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/zipfile.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT e48c8caeda727c9f1c2ba216df5a2630e0c7464e In the zipfile extension, report an error when the size of the archive file :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
