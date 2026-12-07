@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vec1.c",
+        "anchor": "char *zSql = sqlite3_mprintf(\"SELECT %s(?, ?)\", p->zLogFunction);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT b5cfd9aae8ea50bfb1a31b9171f06379220bb9f2 In vec1_train(), quote the name given by the progress option so that it can :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

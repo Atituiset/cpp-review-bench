@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/injection_points.c",
+        "anchor": "before_shmem_exit(injection_points_cleanup, (Datum) 0);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 7e9ec6b2650eb7918393f860004d5086f1a6716d injection_points: Register shmem callback once in injection_points_set_local() :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

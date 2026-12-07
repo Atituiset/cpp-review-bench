@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/fts5_main.c",
+        "anchor": "CsrFlagClear(pCsr, FTS5CSR_REQUIRE_INST);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 46d602a3945b411a03743fe162d7403d97e1aa42 Merge trunk into the post-release-tweaks branch. :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
