@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/describe.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT fe7e2244e4832a3b4acf51764ef190708b6646ad psql: Fix missing replica identity display for partitioned tables :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

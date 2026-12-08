@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/myri10ge.c",
+        "anchor": "__be32 buf[16] __attribute__ ((__aligned__(8)));",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 36727e33dc6a7655d52370afb22696a0b418d70c myri10ge: fix arm64 build error :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/execExpr.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 1badb997dd37fde56b07138ac4f9479978a3c2d9 Fix evaluation of OLD/NEW in RETURNING subquery test expressions. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
