@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/subscriptioncmds.c",
+        "anchor": "if (!stmt->missing_ok)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 65018c398ddeef5c9224b9ad957029cfbbf19e40 Fix lock ordering and stale reads in DROP/ALTER SUBSCRIPTION. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
