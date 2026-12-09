@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/regexp.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT cde531c7abf6f0e58b4b21757a4f01e76efbb0d0 In the regexp extension, correct handling of a quantifier that follows another. A '?' is non-greedy (Perl/Tcl-style) and :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

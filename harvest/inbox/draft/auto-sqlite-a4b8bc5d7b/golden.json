@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/json.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT d0f9199c953f0d1c1440bebacb0602f682b241ba In the JSON parser, use vector processing to accelerate searching for the :: PR 修复动作推断：修复前缓冲区溢出（加长度约束）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
