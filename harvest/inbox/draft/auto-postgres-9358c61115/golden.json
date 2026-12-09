@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/analyze.c",
+        "anchor": "if (verbose || params->log_analyze_min_duration == 0 ||",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT f6c9e03c60866f5442a7ca6f67d3d02323c06a2f Add sampling statistics to autoanalyze completion logs :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

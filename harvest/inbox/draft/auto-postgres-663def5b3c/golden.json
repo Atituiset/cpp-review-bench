@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/tablecmds.c",
+        "anchor": "if (!found)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 7b26e7981ae4ee99c42bd1ac6dec42c53a039e5c Avoid quadratic behavior in MergeConstraintsIntoExisting() :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

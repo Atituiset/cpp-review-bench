@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/os_unix.c",
+        "anchor": "if( pInode->nLock && pFile->h>=0 ){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT cb28ed859db05209b0edaaa90fae808b525c1feb Fix thread-race added by [22f47cf430] (2018-07-26, first released :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

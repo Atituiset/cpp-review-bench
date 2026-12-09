@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/barrier.h",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT b83b037f934ea2bca81cc159e11e6814bb435ac7 Merge branch 'ternary-nospec' :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

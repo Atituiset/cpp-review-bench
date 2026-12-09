@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/os_win.c",
+        "anchor": "if( nByte ==(DWORD)-1 ){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 0df8a197ec5f3dc2a84b00309a18e11ac1baa89e Add a few UNUSED_PARAMETER() entries for msys builds. Squelch a signed-vs-unsigned comparison warning. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

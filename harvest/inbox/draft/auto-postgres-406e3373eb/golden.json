@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/placeholder.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 6f988409231bbaf1c5bf4ae68243ec89a0642773 Create PlaceHolderInfos for PlaceHolderVars in security quals :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
