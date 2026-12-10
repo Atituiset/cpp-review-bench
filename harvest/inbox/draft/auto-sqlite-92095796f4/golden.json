@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vdbeapi.c",
+        "anchor": "if( (pVar->flags & MEM_Int)!=0 && pVar->u.i>=0 && pVar->u.i<=1 ){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT e82aba8598536936931c6072ea692ab6db28b133 Refactor the expire-on-bind mechanism so that it is less likely to trigger :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/msvc.h",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT a736bec9f083b4cfffaf3dc4198cdda3aed56a3b Attempt to fix harmless compiler warnings coming from MSVC2026. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

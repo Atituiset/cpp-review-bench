@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/reorderbuffer.c",
+        "anchor": "txn->txn_flags |= RBTXN_IS_SERIALIZED;",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 135bf9179a7d6b31fec315738412516d7724c63e Fix marking transactions with no spilled changes as serialized. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

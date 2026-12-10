@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/xlog.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 05d296771878d1317e68d109c4157a05d66e7bd6 Fix indentation of xlog.c :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
