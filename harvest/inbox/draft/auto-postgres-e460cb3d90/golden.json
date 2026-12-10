@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pg_combinebackup.c",
+        "anchor": "pg_log_warning(\"--link mode was used; any modifications to the output \"",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 4bb9d2127824111b7968383cf006cf66e3ef0e87 pg_combinebackup: Add --transfer-mode. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

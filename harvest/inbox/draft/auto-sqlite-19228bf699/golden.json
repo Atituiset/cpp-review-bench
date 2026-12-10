@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/btree.c",
+        "anchor": "u8 **ppCell;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 01d2ef3cb63efd8212382f23b810bee0e80eab7c Unroll a hot loop in balance_nonroot() for a reasonable performance boost :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

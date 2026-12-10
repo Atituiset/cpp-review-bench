@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/heap.c",
+        "anchor": "relacl = get_user_default_acl(OBJECT_TABLE, ownerid,",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT bcc3fe494cf75c2793d772fbb47c1d986e15164d Fix ownership and privilege handling for conflict log tables. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

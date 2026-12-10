@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/expr.c",
+        "anchor": "rc = 1;",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT e82aba8598536936931c6072ea692ab6db28b133 Refactor the expire-on-bind mechanism so that it is less likely to trigger :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

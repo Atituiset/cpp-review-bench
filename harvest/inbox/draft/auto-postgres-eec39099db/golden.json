@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/prepjointree.c",
+        "anchor": "if (varno != context->varno)\t/* ignore target subquery itself */",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 71e406cf4cabbd166d2d9b5273da8e43f37a8f1a Wrap variable-free virtual column expansions in FULL JOIN quals :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
