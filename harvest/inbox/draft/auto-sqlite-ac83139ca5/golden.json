@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/test1.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 1e167bc690d3ba6b74e6a4699792193925b53379 Fix issues that occur when the schema is reset while another statement is :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

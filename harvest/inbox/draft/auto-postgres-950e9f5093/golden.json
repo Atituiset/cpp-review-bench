@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/copyfromparse.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT bacc0de81d7b5a8a5cbc5725d3a00f452b658316 Fix DEFAULT marker handling in COPY FROM with HEADER MATCH :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
