@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/walsummarizer.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT fc378a784f2500b73ea5c3d16aabb23fb2ae34e7 Fix comment of GetOldestUnsummarizedLSN() :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

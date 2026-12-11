@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbeaux.c",
+        "anchor": "if( db->bPendingSchemaReset && db->nVdbeActive==0 ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 24f9179e0ffbab3b6d9472e028f84bcc16a2d034 Remove the (now redundant) pending schema reset check at the end of :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

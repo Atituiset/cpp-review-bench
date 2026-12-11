@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbe.c",
+        "anchor": "if( db->nVdbeRead > db->nVDestroy+1 ){",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 1e167bc690d3ba6b74e6a4699792193925b53379 Fix issues that occur when the schema is reset while another statement is :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
