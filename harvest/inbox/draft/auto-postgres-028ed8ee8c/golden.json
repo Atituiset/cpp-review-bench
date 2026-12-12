@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/basebackup_incremental.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 92affd60ad68b8ea645305260f3781a50a98c240 Fix incremental backups after standby promotion :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
