@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/main.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT ddce6cc07a7ef0e507f6832c4b9611af4f8ff224 Harden processing against abusive recursive invocations of SQL, especially :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
