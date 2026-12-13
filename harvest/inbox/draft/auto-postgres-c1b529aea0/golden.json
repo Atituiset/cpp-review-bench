@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/xlog.c",
+        "anchor": "XLogRecord *rechdr = (XLogRecord *) rdata->data;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 608fae30bce1ad0386e4028c32b9c230a5627028 Fix -Wcast-qual warning in XLogInsertRecord() :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
