@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vacuum.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 1b7e95c5d76d4945cb60d1697a3a0846e52e35ce Check privileges before locking partitions/children in VACUUM. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

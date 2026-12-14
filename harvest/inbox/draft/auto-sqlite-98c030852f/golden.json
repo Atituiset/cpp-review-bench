@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fileio.c",
+        "anchor": "fclose(out);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT d146e62996fff4617055efe17077e1fb07ef19ad Merge trunk fixes into the recursion-limit branch. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

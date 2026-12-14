@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/signalfuncs.c",
+        "anchor": "if (proc->backendType == B_AUTOVAC_WORKER)",
+        "line": 12,
+        "function": null,
+        "rationale": "COMMIT e4c395d42479c21081f5c0d9fb063b4c97419f5c Fix permission check for signaling parallel autovacuum workers. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

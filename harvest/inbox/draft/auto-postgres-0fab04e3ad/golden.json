@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/read_stream.c",
+        "anchor": "(flags & READ_STREAM_SEQUENTIAL) == 0 &&",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT b194e239b3746d7902f12193f93f7c763ae322b6 Rename READ_STREAM_SEQUENTIAL to READ_STREAM_NO_ADVICE. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pg_shdepend.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT e76e0864eccfe5afd78d3bf1de1a372d3d92db0a Fix DROP OWNED of both the owner and a grantee of a default ACL :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
