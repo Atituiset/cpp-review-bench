@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/basebackup.c",
+        "anchor": "relative_blkno * BLCKSZ,",
+        "line": 8,
+        "function": null,
+        "rationale": "COMMIT adf981f7f6be8c23f39a6f04895d86285d0e6d64 Fix incremental backup with --with-segsize greater than 4 GB :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
