@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/postgres_fdw.c",
+        "anchor": "attgenerated[0] == ATTRIBUTE_GENERATED_STORED)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 63ff11a408febbc7c8a835bddbb2af2d07cac8f0 postgres_fdw: Include virtual generated columns in IMPORT FOREIGN SCHEMA. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

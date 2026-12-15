@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/func.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 80108e713fca5e0bd07368dec3c48c0ad10fe6ca Attempt to work around the missing signbit() function on 10+ year old :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

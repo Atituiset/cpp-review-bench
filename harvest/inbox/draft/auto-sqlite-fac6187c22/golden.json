@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/insert.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT e51167d4cd529a80984ec46968bc493c94fa0c96 Fix an overzealous XFER optimization. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

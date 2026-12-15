@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/md.c",
+        "anchor": "mdfd(SMgrRelation reln, ForkNumber forknum, BlockNumber blocknum, uint32 *off)",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 2c339697056fff9fb11a4296ff4341c32b930229 Fix AIO assertions with segment size greater than 4 GB :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
