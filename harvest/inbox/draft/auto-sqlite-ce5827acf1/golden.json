@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_main.c",
+        "anchor": "if( pCsr==0 || (pCsr->ePlan==0 || pCsr->ePlan==FTS5_PLAN_SPECIAL) ){",
+        "line": 38,
+        "function": null,
+        "rationale": "COMMIT 3504ed01978e059f6cdc1610d91e6ce77b59cd2b Prevent an fts5 cursor that is already at EOF from being passed to an auxiliary function. Report [bugs:/info/2026-12-15T :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
