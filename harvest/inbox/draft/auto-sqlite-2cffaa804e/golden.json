@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbeInt.h",
+        "anchor": "void sqlite3VdbeIntegerAffinity(Mem*,int bFromText);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 002a9ab0b6f5e3c3fb9c49832db6d914e476540d Only REAL affinity preserves the sign of -0.0. INTEGER and NUMERIC affinity :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/func.c",
+        "anchor": "if( sqlite3Utf8CharLen((char*)zEsc, -1)!=1 ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT b0bd9841a570a7548fe027cecb06ade67664dafd Fix the tail pointer from sqlite3_prepare16() and its variants when the input :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
