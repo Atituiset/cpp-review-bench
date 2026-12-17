@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/trigger.c",
+        "anchor": "bool\t\tshould_free;",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 1cf0bd0a829ff17d91c57f241a69d70464e80170 Free the tuple fetched for BEFORE/INSTEAD OF row triggers :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

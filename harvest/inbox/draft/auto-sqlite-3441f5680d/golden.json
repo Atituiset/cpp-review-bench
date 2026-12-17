@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/json.c",
+        "anchor": "nSize = pParse->nBlob + nExtra;",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT a1b17323b4f0330f19d70f2b8371fd55b00d3399 Fix obscure false-positives in json_valid() for JSONB. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbeapi.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 64d79a5962b8ab0dbc77526a41efdc3002c740b6 Do not allow sqlite3_result_value() to return a pointer value. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

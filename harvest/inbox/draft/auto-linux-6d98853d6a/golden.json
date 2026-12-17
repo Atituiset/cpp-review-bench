@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/btf.c",
+        "anchor": "snprintf(name, sizeof(name), \"%s.inline\", mod->name);",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT db76e4b3b62c3466ba829ce49da26324be6ae1f2 Merge tag 'bpf-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf :: PR 修复动作推断：修复前缓冲区溢出（加长度约束）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/vacuumparallel.c",
+        "anchor": "if (shared->is_autovacuum && pcxt->nworkers > 0)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT db428715000fc4de77b93bb69ae4cf5e431c5865 Fall back to serial vacuum when out of DSM segments. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_config.c",
+        "anchor": "pConfig->pgsz = pgsz;",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 2f98790dd224128726c92a5771334d50fbab5f3a Address another heap buffer overflow in fts5. Report [bugs:/info/2026-12-16T02:05:18Z | 2026-12-16T02:05:18Z]. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

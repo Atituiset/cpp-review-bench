@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pg_dump_sort.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 1afc18a28eb9ca80d1fcfb96a9d7d18aa1f32371 pg_dump: Fix performance regression in dependency sorting. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
