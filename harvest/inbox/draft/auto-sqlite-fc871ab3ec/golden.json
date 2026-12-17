@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_index.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 2e21a28e8d6f579abceae3e995797a866e83356e Fix a buffer overflow in fts5 when merging prefix indexes. Report [bugs:/info/2026-12-16T02:03:22Z | 2026-12-16T02:03:22 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
