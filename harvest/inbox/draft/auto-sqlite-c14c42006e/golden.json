@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/prepare.c",
+        "anchor": "\"SELECT*FROM\\\"%w\\\".%s %sORDER BY rowid\",",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 52919068c2239b34bb6e9c99218a54671a78cf52 When loading the schema of a read-only db, skip only trigger entries whose SQL begins with CREATE TRIGGER, so that the . :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/tcp.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 165445225ae26ecacad0f43845006d4ac35f57ab tcp: fall back to a copy at the folio refcount limit :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/guc.c",
+        "anchor": "if (conv == NULL)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 8f31a75c500116d8a0d8917bd2f4fdb109a170d2 Fix one more infinite loop with GUC_REPORT values :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

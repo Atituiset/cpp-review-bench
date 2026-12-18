@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/mainloop.c",
+        "anchor": "psql_scan_finish(scan_state);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT e86c181b76c19b842195ba6006739d3844d5ddbe psql: Don't process rest of the line after cancellation :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
