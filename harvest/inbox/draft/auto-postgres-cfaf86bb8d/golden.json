@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/parse_agg.c",
+        "anchor": "if (equal(node, tle->expr))",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT b89cd7ce5c02e9e1c3f8c3c03e08e19a3db73b13 Fix matching of GROUP BY items that contain no local Vars :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

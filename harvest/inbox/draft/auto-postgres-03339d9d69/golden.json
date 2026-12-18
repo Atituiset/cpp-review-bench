@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/guc.c",
+        "anchor": "strcmp(item->name, \"data_directory\") == 0)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 2bccda98aca81b4c291e8f870452704361dde991 Make some GUC comparisons case-insensitive :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

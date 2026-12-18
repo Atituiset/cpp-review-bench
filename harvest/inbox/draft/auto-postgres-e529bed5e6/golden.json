@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/command.c",
+        "anchor": "if (!result)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT cdb9c0540f05c4b57f6faa0df1faff8877913384 psql: Fix crash on Ctrl-C in a prompt in a nested script :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
