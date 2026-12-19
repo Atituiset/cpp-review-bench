@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_index.c",
+        "anchor": "int nOut = 0;",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 152da2a6123ffc311ffdf24a843fe0f3360a43c0 Have internal function fts5MergePrefixLists() use 64 bit arithmatic when calculating the size of the output list. Bug 25 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

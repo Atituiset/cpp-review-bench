@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/heapam_indexscan.c",
+        "anchor": "if (scan->xs_want_itup)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT f4b9d6ebb18afa3841d364b06071c5ba7f615c04 Add amgetbatch interface and adopt it in nbtree. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

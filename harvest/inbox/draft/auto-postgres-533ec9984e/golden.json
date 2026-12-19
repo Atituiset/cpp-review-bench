@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/heapam_indexscan.c",
+        "anchor": "if (!heapam_index_heap_fetch(scan, hscan, slot, amgetbatch, false))",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT d1381d4e8319432f94af13c903751c98893a67f5 heapam: Avoid pinning blocks twice during index scans. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

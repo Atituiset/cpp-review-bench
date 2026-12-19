@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/hash.c",
+        "anchor": "if (so->killedItems == NULL)",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT 0052a0b245d5c15a5d68dbd112ef860718ae78f9 Adopt amgetbatch interface in hash index AM. :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
