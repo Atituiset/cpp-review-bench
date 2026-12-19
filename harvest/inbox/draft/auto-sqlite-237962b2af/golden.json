@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pragma.c",
+        "anchor": "if( (db->mDbFlags & DBFLAG_EncodingFixed)==0 ){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 340a9facb43b6efec573b4982b12ffc24d7af08d Do not let PRAGMA encoding change the encoding while another statement is running, as such statements may be holding str :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

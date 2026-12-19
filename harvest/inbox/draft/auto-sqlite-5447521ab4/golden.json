@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/amatch.c",
+        "anchor": "zNext[i-1]++;  /* FIX ME */",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 99c8387f8c901d6950d2883209e5195253046db8 amatch extension: fix an infinite loop which could be triggered by a 0xff byte in a vocabulary word. [bugs:3b4a91b0df|Bu :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
