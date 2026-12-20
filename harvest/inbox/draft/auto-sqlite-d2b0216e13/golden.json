@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/btree.c",
+        "anchor": "Pager *pPager;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT b99c7b6b82f5e628a6617c1c37ddef41fa53cd14 Fix a use-after-free that could occur if an auto-vacuum COMMIT failed on a corrupt database with active statements. Bug  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
