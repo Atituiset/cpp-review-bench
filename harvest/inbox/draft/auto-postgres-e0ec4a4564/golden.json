@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/plpy_main.c",
+        "anchor": "if (get_typtype(argtypes[i]) == TYPTYPE_PSEUDO)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT bd0cec2a48000a30a7637aab8897ed1c6de707b0 Fix plpython's rejection of pseudotype output arguments. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

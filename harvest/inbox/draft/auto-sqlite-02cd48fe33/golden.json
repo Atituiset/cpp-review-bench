@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pager.c",
+        "anchor": "u32 *pDbSize                 /* OUT: Value of original database size field */",
+        "line": 8,
+        "function": null,
+        "rationale": "COMMIT 02256fd631f3d8f823ba171a495ff4cf472153b5 Ensure that the pager page-size is always be restored following a hot-journal rollback, even if errors occur. Bug 36 of  :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/expr.c",
+        "anchor": "if( pParse->nErr ){ return WRC_Abort; }",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 002622a2fd12e3cb0794a90ffd2624591d81854c Avoid a case of leaving (and later using) a pointer to a stack variable in a heap data structure when an error occurs wh :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
