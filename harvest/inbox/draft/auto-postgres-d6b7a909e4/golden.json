@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/commit_ts.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 2e7abffd76c186eac4169cbdc37ad04bedeaa594 Advance minRecoveryPoint before truncating pg_commit_ts in recovery :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

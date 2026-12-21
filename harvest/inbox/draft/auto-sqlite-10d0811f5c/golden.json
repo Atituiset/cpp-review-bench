@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/sqlite3_rsync.c",
+        "anchor": "fflush(stdout);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT cecd2363bdacb3e7a8e1035439e0e1c38b1ff0a6 sqlite3_rsync now flushes stdout after each message, and writes \"Databases were not synced due to errors\" and the -c ver :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

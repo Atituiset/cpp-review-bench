@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/btree.c",
+        "anchor": "i64 n;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT b615d93a3b9ed6ce6a1b68890bacac14ee31ff6d Compute the product in sqlite3BtreeRowCountEst() as a floating-point value,  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/select.c",
+        "anchor": "sqlite3 *db = pParse->db;",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 1f7aae0fce73958fcd6392681c720fc0dcd56466 Invoke the authorizer for the columns compared by the join constraint of a :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
