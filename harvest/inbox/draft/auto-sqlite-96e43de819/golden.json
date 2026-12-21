@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/btree.c",
+        "anchor": "assert( i>=0 && i<=pPage->nCell+pPage->nOverflow );",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 15644ae94d940e10a7a7b48e709eb2ff911b1d2c Relax an assert() in insertCellFast() that can fail on a corrupt database in :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

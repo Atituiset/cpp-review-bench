@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/receivelog.c",
+        "anchor": "if (res == NULL)",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 523d2897d31fc5cd0f8555abba0ba250fd18ec5e pg_receivewal: Fix resuming at the end of a historic timeline :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

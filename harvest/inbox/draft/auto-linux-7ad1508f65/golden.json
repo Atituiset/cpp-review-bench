@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/eventpoll.c",
+        "anchor": "if (!eavail)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 64d0b2eb8742862beb59c400a33fafcf924f1165 Merge branch 'wait-tail-only' :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
