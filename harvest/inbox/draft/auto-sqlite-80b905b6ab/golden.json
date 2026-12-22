@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/analyze.c",
+        "anchor": "UNUSED_PARAMETER2(NotUsed, argc);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 7b6da2b6c0e2312a37472fdc648a27ccc6849865 Minor typo fixes prior to merge. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

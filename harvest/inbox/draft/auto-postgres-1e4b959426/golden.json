@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/commit_ts.c",
+        "anchor": "(void) XLogInsert(RM_COMMIT_TS_ID, COMMIT_TS_TRUNCATE);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 7bb27b2d53544b97265c7f80a0d5695783c99756 Flush WAL before truncating pg_commit_ts :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

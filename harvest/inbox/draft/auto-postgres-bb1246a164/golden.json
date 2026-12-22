@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/command.c",
+        "anchor": "const char *strftime_fmt;",
+        "line": 6,
+        "function": null,
+        "rationale": "COMMIT a55b908ff946cdd3ce32c0ba8e82288af1a89b0d Remove strftime workarounds for -Wformat-y2k :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

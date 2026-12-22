@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/analyze.c",
+        "anchor": "UNUSED_PARAMETER2(NotUsed, argc);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 195a22d96d723a838ef7035943083239fa1a4de0 Extra bounds checking to help out static analyzers.  Some is enabled at :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

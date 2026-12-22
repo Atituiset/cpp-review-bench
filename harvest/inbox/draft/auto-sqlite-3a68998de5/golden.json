@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/main.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 88f5e5b1e678c0c98621867e763c8f6958593331 Further improvements and fixes to bounds checking. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

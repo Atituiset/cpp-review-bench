@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/parse_expr.c",
+        "anchor": "rowexpr->args = expandNSItemVars(pstate, nsitem, sublevels_up,",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT dee477fc3c25975d5d72206abcfbf2152ff8dc29 Fix whole-row references to JOIN USING aliases over CTE cycle columns :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
