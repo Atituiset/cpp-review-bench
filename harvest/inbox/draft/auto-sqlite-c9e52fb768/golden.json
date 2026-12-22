@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vdbeaux.c",
+        "anchor": "if( pParse->nLabel <= -0x4000000 ) return pParse->nLabel;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 88f5e5b1e678c0c98621867e763c8f6958593331 Further improvements and fixes to bounds checking. :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

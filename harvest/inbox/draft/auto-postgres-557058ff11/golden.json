@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/launcher.c",
+        "anchor": "list_free(workers);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 9f6cbe516a97b86d400e4a239443cf92d19c8f4c Fix stopping of unrelated replication workers. :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
