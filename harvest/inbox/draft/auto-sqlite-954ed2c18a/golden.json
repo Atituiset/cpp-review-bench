@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3.c",
+        "anchor": "rc = sqlite3_prepare(db, zSql, -1, &pStmt, 0);",
+        "line": 12,
+        "function": null,
+        "rationale": "COMMIT 5f020403f07601bbbe4b39ebf6af7057cd918676 FTS4 hardening for corrupt schemas: When an fts4 table with the content=  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

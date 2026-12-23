@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/common.c",
+        "anchor": "char\t\tbuf[3];",
+        "line": 9,
+        "function": null,
+        "rationale": "COMMIT 929b6673b8d3c34da8935881a67776b5bad7a634 Improvements to psql --single-step mode :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

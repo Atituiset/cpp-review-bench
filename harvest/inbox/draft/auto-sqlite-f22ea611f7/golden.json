@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/build.c",
+        "anchor": "int isVirtual,   /* True if this is a VIRTUAL table */",
+        "line": 11,
+        "function": null,
+        "rationale": "COMMIT 66d1cb3e7ccfa58e14614b453d0c80c3d86a3ec3 If the authorizer returns SQLITE_IGNORE for SQLITE_CREATE_VTABLE, make the  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

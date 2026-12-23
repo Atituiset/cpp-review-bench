@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/execMain.c",
+        "anchor": "if (IsConflictLogTableNamespace(RelationGetNamespace(rel)))",
+        "line": 1,
+        "function": null,
+        "rationale": "COMMIT aabd65a34aa5c6de7913df8cd4744e6af3387d71 Allow reading conflict log tables in modifying and locking queries. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
