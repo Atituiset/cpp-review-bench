@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/rtree.c",
+        "anchor": "rc = sqlite3_prepare_v3(pRtree->db, pRtree->zReadAuxSql, -1, 0,",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT b44d57ea37f05198c04fd7edf3cabaebe6cb91b4 R-Tree hardening for corrupt schemas: Do not allow the shadow tables of an :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

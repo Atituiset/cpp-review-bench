@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/fts5_main.c",
+        "anchor": "rc = fts5CursorFirstSorted(pTab, pCsr, bDesc);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 7e4e637d658a814dd8d5f3d0aa7a52d422428d45 FTS5 hardening for statements derived from the schema: Require the rank  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

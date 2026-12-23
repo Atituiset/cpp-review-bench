@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/api.c",
+        "anchor": "static const struct SN_env default_SN_env;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 7eaddf0708e7dcf981f5d0a3f8403bb533890eef Update to latest Snowball release. :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

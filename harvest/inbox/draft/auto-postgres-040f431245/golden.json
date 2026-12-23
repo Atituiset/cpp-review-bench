@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pgstat_io.c",
+        "anchor": "bktype == B_CHECKPOINTER || bktype == B_AUTOVAC_WORKER ||",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT d476dbc6303fd5df2b3daf57d8d78cc1c51c7b14 Fix another problem in pg_stat_io for autovacuum workers :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
