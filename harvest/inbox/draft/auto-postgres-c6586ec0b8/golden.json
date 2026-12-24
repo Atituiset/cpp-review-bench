@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/tableam.c",
+        "anchor": "for (int i = 0; i < MAX_FORKNUM; i++)",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT b1d94ec8bab2168e6587eb1999d48d9ed605d4cc Fix all-forks size calculation in table_block_relation_size() :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

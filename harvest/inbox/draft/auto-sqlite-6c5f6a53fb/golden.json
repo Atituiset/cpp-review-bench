@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/string.h",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 8fb239e5e27c4dcaf6fd3dfb5038fcd6cf625984 Initial port of the /fiddle app from Emscripten to plain clang. :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

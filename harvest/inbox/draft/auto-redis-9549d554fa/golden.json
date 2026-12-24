@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/function_lua.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "PR 16517 Fix memory leak when redis.register_function gets a named argument twice :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
