@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pg_basebackup.c",
+        "anchor": "if (dst_ptr - dst >= MAXPGPATH - 1)",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 5f5f42a37374b1256b1631b15e0ae6648cfdcc20 Allow MAXPGPATH - 1 old_dir in -T tablespace mappings :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
