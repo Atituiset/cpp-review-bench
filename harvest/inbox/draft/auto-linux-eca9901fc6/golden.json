@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pci.c",
+        "anchor": "if (PCI_POSSIBLE_ERROR(pmcsr))",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 569b416e51045662d8990c9619fd7cc340ce06ce Revert \"PCI/PME: Reject invalid PMCSR when checking PME status\" :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/window.c",
+        "anchor": "int iSkip;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT f267477e451cac63af1fe90666cc50dcb093b548 Fix the skipping of leading rows that are in no window frame, added by :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
