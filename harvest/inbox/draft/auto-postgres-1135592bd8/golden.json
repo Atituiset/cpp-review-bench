@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pgstat_database.c",
+        "anchor": "if (!pgstat_should_report_connstat())",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 8a2dc9a38fa17f09e75fcb58b39420579ae7b2f9 pgstat: Fix session stats of connections not established yet :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
