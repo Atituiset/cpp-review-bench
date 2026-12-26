@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/base64.c",
+        "anchor": "((((u8)(c))<0x80)? (u8)(b64DigitValues[(u8)(c)]) : 0x80)",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT f0ab268cc5c8920f79a989dc2ddf03450dfd3ff0 base64 extension: a non-ASCII character inside of a group now ends the decode, as documented, rather than being treated  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

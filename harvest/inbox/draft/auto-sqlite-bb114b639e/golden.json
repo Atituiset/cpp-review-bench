@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pragma.c",
+        "anchor": "if( pTab->u.vtab.p==0 ) continue;",
+        "line": 19,
+        "function": null,
+        "rationale": "COMMIT b0d4935f64d6d81139b8415e65155ebcdc1b79a0 Fix \"PRAGMA integrity_check\" so that in shared-cache mode it always uses the vtab object belonging to the current connec :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
