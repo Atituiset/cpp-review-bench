@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/pager.c",
+        "anchor": "assert( pPager->journalOff==JOURNAL_HDR_SZ(pPager) );",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 534d945ddbd5f51d67d070be11fae55804546566 In pager_playback(), do not assume that a journal header with nRec set to  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

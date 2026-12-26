@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/info.c",
+        "anchor": "\"WITH regular_heap (reloid, indtable, toastheap) AS ( \"",
+        "line": 2,
+        "function": null,
+        "rationale": "COMMIT 2ea5a7aa5b377c13fd8dd70e7cb978ebd2144638 Speed up pg_upgrade get_rel_infos_query() processing :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

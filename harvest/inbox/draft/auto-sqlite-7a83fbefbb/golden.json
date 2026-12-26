@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/geopoly.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT ae381e0ed066a8accb30f457cb8a4a4080a48718 Geopoly: do not accept a coordinate that has no digits, e.g. (,1) or (e5,1), as if it were zero. [bugs:f89895ba3b|Bug re :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
