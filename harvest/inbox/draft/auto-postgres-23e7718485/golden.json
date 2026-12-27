@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/ts_utils.h",
+        "anchor": "QueryItem  *valnode;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 6eaeecdaa7fe484f2a85b7f2eaf240b3e4b19cd1 Fix ts_rewrite() to process successive substitutions accurately. :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

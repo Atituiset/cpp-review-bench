@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/sqlite3rbu.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 8fe4b6be6b8202f25d050e47e02f1d4d86f1db27 RBU: fix vacuum for dbs with a 512-byte page size. [bugs:30f6f017ab|Bug report 2026-12-26T20:54:38Z]. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

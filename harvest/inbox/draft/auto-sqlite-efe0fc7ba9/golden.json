@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fileio.c",
+        "anchor": "if( pCur->zBase ){",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 7b897250c9dd972f6e7622293a89aca4490c6b44 The fsdir() table-valued function now ignores its second argument if the first is an absolute path, as documented. This  :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
