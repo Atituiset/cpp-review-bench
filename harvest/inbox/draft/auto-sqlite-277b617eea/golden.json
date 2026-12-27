@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/qrf.c",
+        "anchor": "if( p->spec.eBlob==QRF_BLOB_Auto && p->spec.eStyle==QRF_STYLE_Html ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 42ef58b84028ab71938dfc2b052cdecb69227742 QRF: quote blobs like text in the SQL, JSON, and Tcl text styles when the blob format is \"text\". Fix rendering of blobs  :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

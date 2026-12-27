@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/libpitch-lite.h.c",
+        "anchor": "Returns a string containing library version information in an",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT e566a80857c38ae213f9fe7474bc5a5574d1627a JS build: restore preprocessor version info in the amalgamated output. Remove the kludgy build-time stripping of unused- :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
