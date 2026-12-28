@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts5_main.c",
+        "anchor": "CsrFlagClear(pCsr, FTS5CSR_REQUIRE_DOCSIZE);",
+        "line": 8,
+        "function": null,
+        "rationale": "COMMIT 624cd843d5bdff9aa4af2bda557d2b7366f96722 FTS5: fix a heap overread when decoding a malformed docsize varint and ensure that xColumnSize() continues to return an  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

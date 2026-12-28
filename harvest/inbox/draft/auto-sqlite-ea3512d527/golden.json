@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/expr.c",
+        "anchor": "if( ExprUseXList(p) && p->x.pList!=0 && !db->mallocFailed ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 8aa7567448e41f0bc0a77d1578094ccbbabdbe28 Add ALWAYS on two conditionals that are believed to always be true :: PR 修复动作推断：修复前缺判空即解引用（短路保护 if(ptr && ptr->...)）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

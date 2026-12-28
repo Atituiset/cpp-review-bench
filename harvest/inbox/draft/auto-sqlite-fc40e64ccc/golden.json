@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/window.c",
+        "anchor": "ExprList *pGroupBy = p->pGroupBy;",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 78f6968331fc1d676b520d06da11aa3cb75f4150 Fix GROUP BY handling for window-function queries, so that an integer constant is not confused for a column reference. R :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
