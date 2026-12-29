@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/rtree.c",
+        "anchor": "for(jj=0; jj<pRtree->nAux; jj++){",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT ed87e3c0f2c4b880f4fdfdcef80a1e073b90d051 rtree extension: do not read past the end of the xUpdate args array if a comment in the CREATE VIRTUAL TABLE hides some  :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

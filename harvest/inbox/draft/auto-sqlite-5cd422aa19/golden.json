@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/window.c",
+        "anchor": "if( bIntToNull ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT d702588c9c64e52ef61ca016a58c898cf0e53faf Fix a use-after-free in the previous check-in: :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
