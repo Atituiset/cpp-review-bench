@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/sqlite3rbu.c",
+        "anchor": "z = rbuMPrintf(p, \"%z%s\\\"%w\\\"%s\", z, zSep, zCol, zDesc);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 6e5e94761d9cd2e2a6dfb90ef4a85f780f3db4d1 RBU: honor a collation specified in the PRIMARY KEY of a WITHOUT ROWID table. Formerly an update or vacuum could corrupt :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

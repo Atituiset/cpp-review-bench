@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/relmapper.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT bd97ae1a9c2a3ac788eeb2c432009e1501f29af4 Fix replay of relation map updates for a dropped database :: PR 修复动作推断：修复前缺判空即解引用（加 null 检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

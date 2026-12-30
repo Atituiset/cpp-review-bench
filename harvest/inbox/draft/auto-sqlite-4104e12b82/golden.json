@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/sqldiff.c",
+        "anchor": "sqlite3_free(z);",
+        "line": 7,
+        "function": null,
+        "rationale": "COMMIT 28a118796a131c3444b894b75f9b502ab0a42f65 sqldiff: output all DROP INDEX statements first, so that the script does not fail when a new index reuses the name of an :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

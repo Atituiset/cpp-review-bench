@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/select.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT e886c70c579e9dbd33339dd80e9cf192d76c4681 When an aggregate query reads a column under a COLLATE operator from an  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

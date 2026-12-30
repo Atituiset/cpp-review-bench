@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/sqlite3session.c",
+        "anchor": "sessionAppendPrintf(&sql, &rc, \"%s%s\", zSep, zDflt);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT d02fea408b8cbd04f3f27b42ba1e3c89cfc21cf7 Session extension: use the correct default value for a column added by ALTER TABLE if the DEFAULT is an identifier, or i :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
