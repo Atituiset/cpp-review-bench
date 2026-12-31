@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/wasm-libc.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT b48e54e42bfc38e8d2f3597e177519560e6caf9c js/wasm: add a __multi3() impl to the libc stub because -O3 needs it via sqlite3_str_vprintf() (via sqlite3Multiply128() :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

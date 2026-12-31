@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/fts3_write.c",
+        "anchor": "if( iAbsLevel<0 || iAbsLevel>(nMod<<32) ){",
+        "line": 9,
+        "function": null,
+        "rationale": "COMMIT a5414f962f6d8459b8d1e18768f7b228d6e9d578 Have fts3 avoid infinite recursion when merging segments containing strategically corrupted records. Report [bugs:/info/ :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

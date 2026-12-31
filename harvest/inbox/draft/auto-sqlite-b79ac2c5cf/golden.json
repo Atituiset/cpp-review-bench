@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/select.c",
+        "anchor": "if( pDest->eDest==SRT_EphemTab ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 974f0c66d7ff5829d1e9dbb3c33f6a3dac7457bd Treat an SQLITE_IGNORE return from the authorizer for SQLITE_SELECT as  :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

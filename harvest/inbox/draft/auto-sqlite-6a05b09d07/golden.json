@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3.c",
+        "anchor": "if( !FTS3_POSVAL_OK(iPos1) || !FTS3_POSVAL_OK(iPos2) ) break;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT f06e0df037b0f67a281c69bef13f92ce832aad8c Fix a buffer overread in fts3 that could occur when running a phrase query on an order=desc table with corrupt records.  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

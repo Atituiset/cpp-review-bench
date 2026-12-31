@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/sqlite3session.c",
+        "anchor": "sessionAppendPrintf(&sql, &rc, \"%s%s\", zSep, zDflt);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 96a02d7f7f8a2512624907ac77b45ebe0a3aa365 Merge the latest trunk changes into the branch dealing with the rsync :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

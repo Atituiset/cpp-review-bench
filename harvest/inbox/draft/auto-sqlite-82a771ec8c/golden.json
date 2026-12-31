@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fkey.c",
+        "anchor": "bIgnore = (rcauth==SQLITE_IGNORE);",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT b00895490b2ca636f4081677055844e4c767518d In foreign key checks, treat the parent key as NULL if the authorizer  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

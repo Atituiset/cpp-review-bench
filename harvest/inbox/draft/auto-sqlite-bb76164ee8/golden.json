@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/fts3_snippet.c",
+        "anchor": "a += sqlite3Fts3GetVarint(a, &nToken);",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT 81b41808b828ca1da7ecf4d81ce99b8a3690bf29 Fix another small buffer overread in fts3 that could occur when processing corrupt records. Report [bugs:/info/2026-12-2 :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
