@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vec1.c",
+        "anchor": "0,                    /* xShadowName */",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 428511752d847117e03b3105075330d95a39d8fb Add an xShadowName method to the vec1 virtual table. :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/sentinel.c",
+        "anchor": "line = sdscatprintf(sdsempty(), \"sentinel myid %s\", sentinel.myid);",
+        "line": 7,
+        "function": null,
+        "rationale": "PR 16485 Redis 8.12.2 :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
