@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/config.c",
+        "anchor": "long val;",
+        "line": 5,
+        "function": null,
+        "rationale": "PR 16561 Fix integer overflow and truncation in save config parameters :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
