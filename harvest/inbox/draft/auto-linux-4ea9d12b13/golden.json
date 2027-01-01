@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/intel_lspcon.c",
+        "anchor": null,
+        "line": null,
+        "function": null,
+        "rationale": "COMMIT 3cdc1429d35b9986c28708010e7d5f432b37286f Merge tag 'drm-intel-next-fixes-2026-12-31' of https://gitlab.freedesktop.org/drm/i915/kernel into drm-next :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

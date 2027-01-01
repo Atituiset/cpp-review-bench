@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/pragma.c",
+        "anchor": "iLevel = sqlite3Atoi(zRight);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 9f59d9e232a702d211377a93481463664a560e0e Fix a harmless integer overflow in PRAGMA synchronous, reported by OSSFuzz. :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

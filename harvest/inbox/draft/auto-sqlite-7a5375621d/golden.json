@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/wal.c",
+        "anchor": "if( (iLast-iZero)*sizeof(ht_slot)>pWal->hdr.nPage*sizeof(u32) ){",
+        "line": 4,
+        "function": null,
+        "rationale": "COMMIT d30fb6519c578b377b473c1430ab1aa448e1b826 Use i64 math to compute the size of the WalIterator object to avoid a buffer overrun on 32-bit systems with a corrupt WA :: PR 修复动作推断：修复前解引用（疑似缺判空）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

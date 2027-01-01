@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-476",
+        "file": "src/insert.c",
+        "anchor": "p2 = lblRecheckOk;",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT fa46979a14a43ca3dfd365c2e2b530a6d8bf4574 Fix the uniqueness recheck that runs after a REPLACE trigger fires, for  :: 标题含缺陷信号（fix/leak/overflow/...），未从 diff 定位修复动作",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}

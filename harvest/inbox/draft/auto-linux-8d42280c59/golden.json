@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-415",
+        "file": "src/bond_main.c",
+        "anchor": "kfree(SLAVE_AD_INFO(slave));",
+        "line": 5,
+        "function": null,
+        "rationale": "COMMIT 60033c8dd82da88b3dc7bfdd0895dfcea7017078 Merge tag 'net-7.5-rc1' of git://git.kernel.org/pub/scm/linux/kernel/git/netdev/net :: PR 修复动作推断：修复前释放/双重释放（加释放守卫）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
