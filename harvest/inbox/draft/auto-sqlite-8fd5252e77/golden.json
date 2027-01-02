@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/prepare.c",
+        "anchor": "if( db->pDisconnect ) sqlite3VtabUnlockList(db);",
+        "line": 2,
+        "function": null,
+        "rationale": "COMMIT 6f969cc9a2cc2327dc6a85bdc6e67cd40b16d783 Do not let an OOM in SQL run by an xDisconnect method invoked from  :: PR 修复动作推断：修复前越界访问（加边界检查）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
