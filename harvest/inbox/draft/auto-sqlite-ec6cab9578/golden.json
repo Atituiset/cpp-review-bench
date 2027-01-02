@@ -1,0 +1,16 @@
+{
+  "expected": {
+    "must_find": [
+      {
+        "scenario": "cwe-787",
+        "file": "src/vtablog.c",
+        "anchor": "int n = sqlite3_value_bytes(p);",
+        "line": 3,
+        "function": null,
+        "rationale": "COMMIT 6f969cc9a2cc2327dc6a85bdc6e67cd40b16d783 Do not let an OOM in SQL run by an xDisconnect method invoked from  :: merged fix-PR（默认候选，待 LLM/人审定真值）",
+        "severity": "important"
+      }
+    ],
+    "must_not_find": []
+  }
+}
